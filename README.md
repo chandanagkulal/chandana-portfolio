@@ -4,7 +4,7 @@ A personal portfolio website showcasing my technical skills, projects, education
 
 ## Live Portfolio
 
-🔗 https://chandana-portfolio-inky.vercel.app
+🔗 https://chandanagkulal.vercel.app
 
 ## About
 
